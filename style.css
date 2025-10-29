@@ -1,0 +1,43 @@
+body {
+    background-color: aqua;
+}
+
+h1 {
+    color: red;
+}
+
+h2 {
+    color: greenyellow;
+}
+
+h1,h2 {
+    text-align: center;
+}
+
+.advertencia {
+color: yellow;
+background-color: red;
+padding: 10px;
+font-style: italic;
+}
+
+#logo {
+    width: 500px;
+}
+
+#parrafo-logo {
+    text-align: center;
+}
+
+.boton {
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+h1,h2,p {
+    color: blue;
+}
+
